@@ -1,0 +1,56 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: url('auditorium-image.jpg') no-repeat center center fixed;
+  background-size: cover;
+  font-family: sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.keys {
+  display: flex;
+  flex-direction: row;       /* Teclas en línea horizontal */
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;               /* Espaciado sutil entre teclas */
+}
+
+.key {
+  display: flex;
+  flex-direction: column;    /* Letra arriba, sonido abajo */
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+  height: 100px;
+  border: 4px solid black;
+  border-radius: 5px;
+  background: rgba(0, 0, 0, 0.5);
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+  transition: transform 0.07s ease, box-shadow 0.07s ease, border-color 0.07s ease;
+  color: #fff;
+  text-shadow: 0 0 5px #000;
+}
+
+.playing {
+  transform: scale(1.1);
+  border-color: #ffc600;
+  box-shadow: 0 0 20px #ffc600, 0 0 30px #ffc600 inset;
+}
+
+kbd {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #ffc600;
+  text-shadow: 0 0 10px #000;
+  margin-bottom: 0.3rem;
+}
+
+.sound {
+  font-size: 0.9rem;
+  color: #ffc600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
